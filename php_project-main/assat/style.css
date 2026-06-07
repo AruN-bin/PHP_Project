@@ -1,0 +1,304 @@
+/* LOG IN */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+#login-body {
+    min-height: 100vh;
+    background: url("/php_project/app/assat/image/bg_m_img.webp") no-repeat center/cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Card */
+#main-login {
+    width: 100%;
+    max-width: 400px;
+    padding: 35px 30px;
+
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+/* Logo */
+#logo {
+    width: 70px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Inputs */
+.form-control {
+    border-radius: 10px;
+    border: none;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+/* Focus glow */
+.form-control:focus {
+    box-shadow: 0 0 10px rgba(5, 194, 100, 0.6);
+}
+
+/* Labels */
+.form-floating label {
+    color: #666;
+}
+
+/* Checkbox */
+.form-check-label {
+    color: #fff;
+}
+
+/* Button */
+button {
+    border-radius: 10px;
+    background: linear-gradient(45deg, #0d6efd, #4dabf7);
+    border: none;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(13, 110, 253, 0.5);
+}
+
+/* Links */
+a {
+    color: #00d4ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    #main-login {
+        padding: 25px 20px;
+    }
+}
+
+/* register */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+#signup-body {
+    min-height: 100vh;
+    background: url("/php_project/app/assat/image/bg_m_img.webp") no-repeat center center/cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Glass Card */
+#main-signup {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px 30px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+/* Logo */
+#img-reg {
+    width: 70px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+/* Inputs */
+.form-control {
+    border-radius: 10px;
+    border: none;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.85);
+}
+
+/* Input focus effect */
+.form-control:focus {
+    box-shadow: 0 0 10px rgba(13, 110, 253, 0.6);
+    outline: none;
+}
+
+/* Floating label */
+.form-floating label {
+    color: #666;
+}
+
+/* Gender section */
+.form-label {
+    color: #fff;
+    font-weight: 500;
+}
+
+.form-check-label {
+    color: #fff;
+}
+
+/* Button */
+button[type="submit"] {
+    border-radius: 10px;
+    background: linear-gradient(45deg, #0d6efd, #4dabf7);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(13, 110, 253, 0.5);
+}
+
+/* Links */
+a {
+    color: #00d4ff;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Footer text */
+p {
+    font-size: 14px;
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+    #main-signup {
+        padding: 25px 20px;
+    }
+}
+
+/*<------------------------------------------------------------------------->*/
+/* =========================
+   GLOBAL
+========================= */
+
+body {
+    margin: 0;
+    padding-top: 70px;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('/php_project/app/assat/image/m_bg_img.webp');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =========================
+   NAVBAR (GLOBAL REUSABLE)
+========================= */
+
+#main-navbar {
+    background: rgba(15, 23, 42, 0.95);
+    /* navbar ONLY background */
+    backdrop-filter: blur(10px);
+}
+
+#main-navbar .navbar-brand {
+    color: white !important;
+}
+
+#main-navbar .nav-link {
+    color: #cbd5e1 !important;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+#main-navbar .nav-link:hover {
+    color: white !important;
+}
+
+/* =========================
+   HERO SECTION (FIXED CENTER)
+========================= */
+
+#hero-section {
+    min-height: 90vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* HERO BOX (NOW FIXED) */
+.hero-box {
+    max-width: 750px;
+
+    background: rgba(255, 255, 255, 0.10);
+    backdrop-filter: blur(8px);
+
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 25px;
+
+    padding: 60px;
+    text-align: center;
+
+    color: white;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+/* TEXT */
+.hero-box h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero-box p {
+    color: #e2e8f0;
+    font-size: 1.1rem;
+}
+
+/* BUTTON */
+.hero-btn {
+    display: inline-block;
+    margin-top: 20px;
+
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    color: white;
+
+    padding: 12px 28px;
+    border-radius: 30px;
+
+    text-decoration: none;
+}

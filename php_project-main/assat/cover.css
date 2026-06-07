@@ -1,0 +1,70 @@
+/* Full height fix */
+html,
+body {
+    height: 100%;
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+}
+
+body.fade-out {
+    opacity: 0.8;
+}
+
+.logo {
+    height: 50px;
+}
+
+/* Loader overlay */
+#page-loader {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+
+    z-index: 9999;
+}
+
+#page-loader.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+/* Show loader */
+#page-loader.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(rgba(17, 17, 17, 0.6),
+            rgba(0, 0, 0, 0.6)),
+        url('/php_project/app/assat/image/earth.jpg') center;
+
+    background-size: cover;
+}
+
+/* Text shadow for readability */
+h1,
+p {
+    text-shadow: 0 4px 10px rgba(116, 19, 207, 0.6);
+}
+
+/* Navbar hover effect */
+.nav-link:hover {
+    text-decoration: underline;
+}
+
+/* Button tweak */
+.btn-light {
+    color: #000;
+}
